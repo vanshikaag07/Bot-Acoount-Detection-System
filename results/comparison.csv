@@ -1,0 +1,5 @@
+model,test_rows,accuracy,precision,recall,f1,auc,best_epoch,epochs_run
+Hybrid (text + metadata),375,0.8667,0.9107,0.8138,0.8596,0.9462,2,7
+(a) Metadata-only MLP,375,0.5013,0.5024,0.5638,0.5313,0.5141,6,11
+(b) Text-only LSTM,375,0.8853,0.9006,0.8670,0.8835,0.9543,2,7
+(c) Logistic regression (metadata),375,0.4427,0.4478,0.4787,0.4627,0.4512,,
