@@ -6,13 +6,16 @@ scales the numeric fesatures of the dataset so that columns with big values such
 and retweet count don't overpower the other features such as verified and mention count.
 """
 
-def scale_features(df):
-    feature_cols = [
-        'Follower Count',
-        'Retweet Count',
-        'Mention Count',
-        'Verified'
-    ]
+def scale_features(df, feature_cols=None):
+    # default to the original 4 columns so existing callers behave the same;
+    # pass a custom list (e.g. including the engineered features) to scale more
+    if feature_cols is None:
+        feature_cols = [
+            'Follower Count',
+            'Retweet Count',
+            'Mention Count',
+            'Verified'
+        ]
 
     scaled_df = df.copy()
     scaler = StandardScaler()
