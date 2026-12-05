@@ -19,14 +19,7 @@ import pandas as pd
 def add_features(df: pd.DataFrame, reference_date=None) -> pd.DataFrame:
     df = df.copy()
 
-<<<<<<< HEAD
     # feature 1: account age in days 
-=======
-    # --- Feature 1: account age in days ---
-    # Pass reference_date (e.g. the training split's max "Created At") to
-    # measure val/test accounts against the same date; by default the
-    # newest date in df is used.
->>>>>>> vanshika-model
     df["Created At"] = pd.to_datetime(df["Created At"], errors="coerce")
     if reference_date is None:
         reference_date = df["Created At"].max()
