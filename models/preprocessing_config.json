@@ -1,0 +1,21 @@
+{
+  "meta_cols": [
+    "Follower Count",
+    "Retweet Count",
+    "Mention Count",
+    "Verified",
+    "account_age_days",
+    "retweet_follower_ratio"
+  ],
+  "seq_len": 60,
+  "account_age_reference_date": "2023-05-31 06:15:43",
+  "output": "softmax [P(human), P(bot)]; bot probability = column 1",
+  "bot_threshold": 0.7,
+  "human_threshold": 0.3,
+  "rows_used": 2500,
+  "split_sizes": {
+    "train": 1750,
+    "val": 375,
+    "test": 375
+  }
+}
